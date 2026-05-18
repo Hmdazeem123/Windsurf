@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<record_update table="sys_db_object">
+    <sys_db_object action="INSERT_OR_UPDATE">
+        <name>x_2022294_basha_sn_ai_snow</name>
+        <label>AI Snow</label>
+        <scope>x_2022294_basha_sn</scope>
+        <super_class/>
+        <create_access>true</create_access>
+        <delete_access>true</delete_access>
+        <read_access>true</read_access>
+        <update_access>true</update_access>
+        <access>public</access>
+        <auto_number>false</auto_number>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_default>false</dynamic_creation_default>
+        <extend/>
+        <is_extendable>false</is_extendable>
+        <label_suffix/>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>x_2022294_basha_sn_ai_snow</name>
+        <number_field/>
+        <provider_class/>
+        <read_only>false</read_only>
+        <scriptable_table>false</scriptable_table>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2024-05-18 00:00:00</sys_created_on>
+        <sys_id/>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AI Snow</sys_name>
+        <sys_package display_value="Basha SN" source="x_2022294_basha_sn">x_2022294_basha_sn</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Basha SN">x_2022294_basha_sn</sys_scope>
+        <sys_update_name>sys_db_object_x_2022294_basha_sn_ai_snow</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2024-05-18 00:00:00</sys_updated_on>
+        <text_index>false</text_index>
+        <user_role/>
+        <ws_enabled>true</ws_enabled>
+    </sys_db_object>
+</record_update>
